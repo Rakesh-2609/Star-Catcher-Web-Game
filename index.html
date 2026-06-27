@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-select=none">
+    <title>Star Catcher Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <div class="ui-panel">
+            <div id="score-display">Score: 0</div>
+            <div id="lives-display">Lives: ❤️❤️❤️</div>
+        </div>
+        
+        <div id="game-over-screen">
+            <h2 style="font-size: 2.5rem; color: #ff4a4a; margin-bottom: 10px;">Game Over</h2>
+            <p id="final-score" style="font-size: 1.3rem; margin-bottom: 20px;">Your Score: 0</p>
+            <button onclick="resetGame()">Play Again</button>
+        </div>
+
+        <canvas id="gameCanvas" width="360" height="640"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
